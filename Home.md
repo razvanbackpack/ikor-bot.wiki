@@ -25,3 +25,9 @@ There is a modifier, but it is set to x1.
 1. Copy `.env.example` to `.env`
 2. Get your bot token and fill it in `.env`
 3. `cd` into the code and then run `npm run dev`
+
+
+## Create your own command
+```npm run create-command -- <command-name>```
+Will automatically create a file in `./src/commands/` with the given `<command-name>`
+The bot features an auto-loading system, so all you have to do is focus on the command functionality itself; everything else is taken care of.
