@@ -2,9 +2,14 @@ Welcome to the ikor-bot wiki!
 
 You can find here some basic info about `ikor-bot`, how to run it, and how to modify it.
 
-## What's in here?
+### Tech Stack
+- TypeScript + Node.JS
+- better-sqlite3 
+- tsx
 
-### Commands
+### What's in here?
+
+#### Commands
 | COMMAND     | WHAT DO                                   |
 |-------------|-------------------------------------------|
 | ping        | Responds with Pong!                       |
@@ -14,7 +19,7 @@ You can find here some basic info about `ikor-bot`, how to run it, and how to mo
 | leaderboard | Shows the server's Level rank leaderboard |
 | roll        | Roll a dice!                              |
 
-### XP & Level system
+#### XP & Level system
 The bot has a very basic XP and level system coded.
 Messages are checked, for each user, based on a cooldown timer, and then rewarded XP points, and a level up if XP is enough.
 
