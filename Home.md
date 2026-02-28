@@ -28,6 +28,10 @@ There is a modifier, but it is set to x1.
 
 
 ## Create your own command
-```npm run create-command -- <command-name>```
-Will automatically create a file in `./src/commands/` with the given `<command-name>`
-The bot features an auto-loading system, so all you have to do is focus on the command functionality itself; everything else is taken care of.
+```npm run create-command -- <command-name>```  
+This creates `./src/commands/<command-name>.ts` with the default command boilerplate.
+
+> Commands are discovered and loaded automatically at runtime, so after implementing the command
+> logic, no manual import or registration step is required.
+
+ 
