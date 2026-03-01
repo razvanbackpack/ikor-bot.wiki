@@ -29,7 +29,7 @@ There is a modifier, but it is set to x1.
 ## How to run it?
 1. Copy `.env.example` to `.env`
 2. Get your bot token and fill it in `.env`
-3. `cd` into the code and then run `npm run dev`
+3. Run `npm run dev`
 
 
 ## Create your own command
